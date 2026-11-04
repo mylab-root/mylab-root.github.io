@@ -134,6 +134,3 @@ The ZnCl<sub>2</sub> may be substituted with ZnSO<sub>4</sub>&bullet;7H<sub>2</s
 | :------:                                | :---:               | :---:              | :---:                     | :---:                   | :-:         |
 | ZnSO<sub>4</sub>&bullet;7H<sub>2</sub>O | 287.56              | 0.0015             | 0.4313                    | 0.2157                  | &#8551;     |
 |||||||
-
-<br>
-<div style='page-break-after: always;'></div>

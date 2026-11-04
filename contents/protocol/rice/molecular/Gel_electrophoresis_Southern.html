@@ -362,13 +362,31 @@ code {
           : 'default'
     });
   </script>
+<style>
+  /* 1. Style for inline code (text wrapped in single backticks `like this`) */
+  :not(pre) > code {
+    color: #0072B2 !important;            /* Dark text color for high contrast */
+    background-color: #f0f0f0 !important; /* Light gray background box */
+    padding: 2px 5px !important;
+    border-radius: 4px !important;
+    font-size: 0.9em !important;
+  }
+
+  /* 2. Style for multi-line code blocks (fenced with ```) */
+  pre code, pre code.hljs {
+    color: #0072B2 !important;            /* Dark text color for high contrast */
+    background-color: #f0f0f0 !important; /* Light gray background box */
+    display: block !important;
+    padding: 10px !important;
+    border-radius: 5px !important;
+  }
+</style>
 <h1 id="gel-electrophoresis-southern"><strong>Gel electrophoresis (Southern)</strong></h1>
-<br>
-<h1 id="preparation">Preparation</h1>
+<p>Usage amount per slot:</p>
 <table>
 <thead>
 <tr>
-<th style="text-align:center">Material</th>
+<th style="text-align:left">Material</th>
 <th style="text-align:center">Concentration</th>
 <th style="text-align:center">Final concentration</th>
 <th style="text-align:center">Location</th>
@@ -376,55 +394,55 @@ code {
 </thead>
 <tbody>
 <tr>
-<td style="text-align:center">PCR product</td>
+<td style="text-align:left">PCR product</td>
 <td style="text-align:center">--</td>
 <td style="text-align:center">--</td>
-<td style="text-align:center">Store at 4°C</td>
+<td style="text-align:center">4°C</td>
 </tr>
 <tr>
-<td style="text-align:center">TAE buffer <sup>※</sup></td>
+<td style="text-align:left">TAE buffer <sup>※</sup></td>
 <td style="text-align:center">50X</td>
 <td style="text-align:center">0.5X</td>
 <td style="text-align:center">II</td>
 </tr>
 <tr>
-<td style="text-align:center">Agarose gel <sup>†</sup></td>
+<td style="text-align:left">Agarose gel <sup>†</sup></td>
 <td style="text-align:center">--</td>
 <td style="text-align:center">3%</td>
 <td style="text-align:center">II</td>
 </tr>
 <tr>
-<td style="text-align:center">SYBR<sup>®</sup> stock solution <sup>*</sup></td>
+<td style="text-align:left">SYBR<sup>®</sup> stock solution <sup>*</sup></td>
 <td style="text-align:center">1000X</td>
 <td style="text-align:center">1X</td>
 <td style="text-align:center">II</td>
 </tr>
 <tr>
-<td style="text-align:center">Loading Dye</td>
+<td style="text-align:left">Loading Dye</td>
 <td style="text-align:center">6X</td>
 <td style="text-align:center">1X</td>
 <td style="text-align:center">4°C (c)</td>
 </tr>
 <tr>
-<td style="text-align:center">RTU-100 (Ladder marker)</td>
+<td style="text-align:left">RTU-100 (Ladder marker)</td>
 <td style="text-align:center">--</td>
 <td style="text-align:center">--</td>
 <td style="text-align:center">4°C (c)</td>
 </tr>
 <tr>
-<td style="text-align:center"></td>
+<td style="text-align:left"></td>
 <td style="text-align:center"></td>
 <td style="text-align:center"></td>
 <td style="text-align:center"></td>
 </tr>
 </tbody>
 </table>
-<p><sup>※</sup> To prepare the 0.5X TAE buffer, make at least 1 L, as each run requires at least 500 mL 0.5X TAE buffer;</p>
+<p><sup>※</sup> To prepare the 0.5X TAE buffer, make at least 1 L, as each run requires at least 500 mL 0.5X TAE buffer.</p>
 <p><sup>†</sup> The big gel slot requires around 40 mL gel solution; the small gel slot requires 20 mL gel solution. For example, to make a 3% big gel, add 1.2 g agarose powder (ultra pure grade) to 40 mL 0.5X TAE buffer.</p>
-<p><sup>*</sup> To prepare 1000X SYBR stock solution, dilutes 100 µL SYBR<sup>®</sup> raw solution with 900 µL DMSO. This chemical is used to stain the DNA and detected by UV radiation.</p>
-<br>
+<p><sup>*</sup> To prepare 1000X SYBR stock solution, dilutes 100 μL SYBR<sup>®</sup> raw solution with 900 μL DMSO. This chemical is used to stain the DNA and detected by UV radiation.</p>
+<!-- <div style='page-break-after: always;'></div> -->
 <h1 id="procedure">Procedure</h1>
-<h2 id="step-1-make-gel">Step 1: Make gel</h2>
+<h2 id="step-1-make-gel"><strong>Step 1: Make gel</strong></h2>
 <ol>
 <li>Prepare the gel. After adding agarose powder into the 0.5X TAE buffer, melt them with microwave. Gently shake the vial during each time points.</li>
 </ol>
@@ -438,52 +456,77 @@ code {
 </ol>
 <blockquote>
 <ul>
-<li>For example, 40 mL gel requires 40 <i>µ</i>L 1000X SYBR stock solution.</li>
+<li>For example, 40 mL gel requires 40 <i>μ</i>L 1000X SYBR stock solution.</li>
 </ul>
 </blockquote>
 <ol start="3">
 <li>Pour the gel into the gel container and wait for solidification (around 15 mins);</li>
 </ol>
-<br>
-<div style='page-break-after: always;'></div>
-<h2 id="step-2-set-up-the-electrode-machine">Step 2: Set up the electrode machine</h2>
-<ol start="4">
-<li>Prepare the electropheresis machine, the electrode direction should be from negative to positive;</li>
-<li>After the gel was solidified, put the gel container together with the gel into the elctrophoresis machine;</li>
-<li>Add some TAE buffer (same strength with the gel; 0.5X in this case) into the electropheresis machine<br>
-and make sure the gel was fully submerged in the buffer;</li>
+<h2 id="step-2-set-up-the-electrode-machine"><strong>Step 2: Set up the electrode machine</strong></h2>
+<ol>
+<li>
+<p>Prepare the electropheresis machine, the electrode direction should be from negative to positive;</p>
+</li>
+<li>
+<p>After the gel was solidified, put the gel container together with the gel into the elctrophoresis machine;</p>
+</li>
+<li>
+<p>Add some TAE buffer (same strength with the gel; 0.5X in this case) into the electropheresis machine<br>
+and make sure the gel was fully submerged in the buffer;</p>
+</li>
 </ol>
-<h2 id="step-3-load-sample">Step 3: Load sample</h2>
-<ol start="7">
-<li>Add loading dye to the PCR product. The loading dye final concentration should be 1X.<br>
-For example, 2 µL 6X loading dye + 10 µL PCR product;</li>
-<li>Gently inject 2 µL ladder marker into the first and the last wells of the gel;</li>
-<li>Gently inject the blank and the PCR products ( around 6 µL ) into the wells;</li>
+<h2 id="step-3-load-sample"><strong>Step 3: Load sample</strong></h2>
+<ol>
+<li>
+<p>Add loading dye to the PCR product. The loading dye final concentration should be 1X. For example, 2 μL 6X loading dye + 10 μL PCR product;</p>
+</li>
+<li>
+<p>Gently inject 2 μL ladder marker into the first and the last wells of the gel;</p>
+</li>
+<li>
+<p>Gently inject the blank and the PCR products ( around 6 μL ) into the wells;</p>
+</li>
 </ol>
-<h2 id="step-4-start-running">Step 4: Start running</h2>
-<ol start="10">
+<h2 id="step-4-start-running"><strong>Step 4: Start running</strong></h2>
+<ol>
 <li>Set the voltage as <b>135 V</b> and the runtime as <b>40 mins</b>;</li>
 </ol>
 <blockquote>
-<p>5 ~ 10 V / cm for DNA size &lt; 1 kb;<br>
-4 ~ 10 V / cm for DNA size between 1 ~ 12 kb;<br>
-1 ~ 3 V / cm for DNA size greater than 12 kb.<br>
-<i>For our machine, the distance between the electrodes is around 13.5 cm.</i></p>
+<ul>
+<li>5 ~ 10 V / cm for DNA size &lt; 1 kb;</li>
+<li>4 ~ 10 V / cm for DNA size between 1 ~ 12 kb;</li>
+<li>1 ~ 3 V / cm for DNA size greater than 12 kb.<br>
+<i>For our machine, the distance between the electrodes is around 13.5 cm.</i></li>
+</ul>
 </blockquote>
-<h2 id="step-5-gel-imaging">Step 5: Gel-imaging</h2>
+<h2 id="step-5-gel-imaging"><strong>Step 5: Gel-imaging</strong></h2>
 <ol>
-<li>Turn on the machine (Bio-Rad Gel Doc XR+);</li>
-<li>Put in the gel;</li>
-<li>Start up the &quot;Image Lab&quot; software;</li>
-<li>New protocol;</li>
-<li>Gel imaging;</li>
-<li>Application → Select → Nucleic acid → SYBR<sup>®</sup> Safe;</li>
-<li>Position Gel → Filter 1 → adjust gel position;</li>
-<li>Run protocol;</li>
-<li>Export for publication ( Export for analysis is 16-bit images ).</li>
+<li>
+<p>Turn on the machine ( Bio-Rad Gel Doc XR+ ).</p>
+</li>
+<li>
+<p>Put in the gel.</p>
+</li>
+<li>
+<p>Start up the <code>Image Lab</code> software.</p>
+</li>
+<li>
+<p><code>New protocol</code> → <code>Gel imaging</code>.</p>
+</li>
+<li>
+<p><code>Application</code> → <code>Select</code> → <code>Nucleic acid</code> → <code>SYBR<sup>®</sup> Safe</code>.</p>
+</li>
+<li>
+<p><code>Position Gel</code> → <code>Filter 1</code> → adjust gel position.</p>
+</li>
+<li>
+<p><code>Run protocol</code>.</p>
+</li>
+<li>
+<p><code>Export for publication</code> ( Export for analysis is 16-bit images ).</p>
+</li>
 </ol>
-<br>
-<hr><h2 style="text-align: center">Done !!!</h2><hr>
-<br>
+<p><br><hr><h2 style="text-align: center">Done !!!</h2><hr></p>
+
 </body>
 </html>
