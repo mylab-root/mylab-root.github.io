@@ -58,6 +58,8 @@ Usage amount per sample:
 
 4. (optional) Water bath ( <b style='color: red'>56&deg;C</b>, <b style='color: red'>1 min</b> ). Help to disrupt the tissue and release RNA.
 
+> - This step will increase the RNA concentration by approximately 2–3 fold; however, it will also noticeably compromise RNA integrity. Therefore, this step is not recommended for RNA-seq applications.
+
 5. Now we get the <b style='color: darkorange'>raw lysate</b>.
 
 ## **Step 2: Collect the lysate supernatant**
@@ -131,4 +133,6 @@ Usage amount per sample:
 
 4. Store the RNA eluate at <b>&minus;20&deg;C</b> ( few weeks ) or <b>&minus;80&deg;C</b> ( > 1 year ).
 
-<br><hr><h2 style="text-align: center">Done !!!</h2><hr>
+<br>
+<hr><h2 style="text-align: center">Done !!!</h2><hr>
+

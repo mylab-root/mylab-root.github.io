@@ -37,7 +37,18 @@
 
 # Procedure
 
-All instruments should be sterilized prior to the experiment
+<div style='border-left: 5px solid #cc3300; padding: 0px 0px 0px 5px; font-size: 1.05em;'>
+  <ul>
+    <li>All instruments should be sterilized prior to the experiment.</li>
+    <li>All RNA samples should be should be placed on ice.</li>
+    <li>The ladder and marker reagent should be placed on ice.</li>
+    <li>Place the pipette tip to the bottom of the chip wells and gently dispense.</li>
+    <li>Pipette tip <b style='color:red'>DO NOT</b> touch the wall of the chip.</li>
+    <li><b style='color:red'>DO NOT</b> press the pipette until second stage to avoid bubbles.</li>
+  </ul>
+</div>
+
+
 
 ## **Step 1: Gel-Dye Mix**
 
@@ -51,13 +62,13 @@ One set of Gel-Dye Mix is for one chip ( 12 wells ).
 
 ## **Step 2: Decontaminate the instrument electrode**
 
-1. Pipette <b style='color: darkorange'>350 &mu;L RNaseZap&trade; solution</b> into an Electrode Cleaner ( we reuse this, marked as "RNaseZap" ). Close the machine lid to submerge the electrode probe into the solution for <b style='color: darkorange'>3 mins</b>.
+1. Switch on the PC and execute the <code style='color: purple'>2100 Expert</code> software.
 
-2. Pipette <b style='color: darkorange'>350 &mu;L RNase-free water</b> into an Electrode Cleaner ( we reuse this, marked as "RNase-free water" ). Close the machine lid to submerge the electrode probe into the water for <b style='color: darkorange'>3 mins</b>.
+2. Pipette <b style='color: darkorange'>350 &mu;L RNaseZap&trade; solution</b> into an Electrode Cleaner ( we reuse this, marked as "RNaseZap" ). Close the machine lid to submerge the electrode probe into the solution for <b style='color: darkorange'>30 secs</b>.
 
-3. Keep the lid opened for <b style='color: darkorange'>1 min</b> to <b style='color: darkorange'>air-dry</b> the electrode.
+3. Pipette <b style='color: darkorange'>350 &mu;L RNase-free water</b> into an Electrode Cleaner ( we reuse this, marked as "RNase-free water" ). Close the machine lid to submerge the electrode probe into the water for <b style='color: darkorange'>30 secs</b>.
 
-<div style='border-left: 5px solid purple; padding: 10px 0 10px 20px; font-size: 1.1em;'>During this period, switch on the PC and execute the <code style='color: purple'>2100 Expert</code> software.</div>
+4. Keep the lid opened for <b style='color: darkorange'>1 min</b> to <b style='color: darkorange'>air-dry</b> the electrode.
 
 ## **Step 3: Load <b style='color: #40B5AD'>Gel-Dye Mix</b>**
 
@@ -95,7 +106,11 @@ One set of Gel-Dye Mix is for one chip ( 12 wells ).
 
 > - substitute with <b style='color: forestgreen'>1 &mu;L Marker</b> for unused sample wells.
 
-2. Put the chip <b style='color: darkorange'>horizontally</b> in the <b style='color: darkorange'>IKA vortexer</b> and vortex for <b style='color: darkorange'>1 min</b> at <b style='color: darkorange'>2400 rpm</b>. Hover your hand over the chip because it might fly out due to an overly strong vortex.
+2. Put the chip <b style='color: darkorange'>horizontally</b> in the <b style='color: darkorange'>IKA vortexer</b> and vortex for <b style='color: darkorange'>1 min</b> at <b style='color: darkorange'>2000 ~ 2400 rpm</b>. Hover your hand over the chip because it might fly out due to an overly strong vortex.
+
+<div style='border-left: 5px solid #cc3300; padding: 0px 0px 0px 20px;'>
+  Please inspect the chip wells to confirm there are no air bubbles and that the solution meniscus is not too close to the top edge of the well. Both conditions can cause leakage currents between electrodes, resulting in a failed experiment. Simply exclude the problematic well by carefully aspirating the solution with a pipette.
+</div>
 
 3. Run the chip in the Agilent 2100 Bioanalyzer instrument within 5 mins.
 
@@ -122,4 +137,28 @@ One set of Gel-Dye Mix is for one chip ( 12 wells ).
 > - Quick look at RIN value, `Data` &rarr; `Chip summary`
 > - Quick look at RNA concentration, `Data` &rarr; `Electropherogram`
 
+<!-- <div style='page-break-after: always;'></div> -->
+
+## **Step 8: Adjust parameters**
+
+If RIN value is not available, you can try to modify the parameters in `Electropherogram` &rarr;
+Look at the right panel &rarr; `Global` &rarr; `Advanced` &rarr; Scroll down to the bottom and set:
+
+| Parameters                          | Default value    | Adjust to |
+| :----------                         | :---:            | :---:     |
+| Pre Region Anomaly...               | 0.6              | 1         |
+| 5S Region Anomaly...                | 0.5              | 1         |
+| Fast Region Anomaly...              | 1                | 1         |
+| Inter Region Anomaly...             | 0.7              | 1         |
+| Precursor Region Anomaly...         | 0.46             | 1         |
+| Post Region Anomaly...              | 0.45             | 1         |
+| Baseline Anomaly...                 | 0.51             | 1         |
+| Ribosomal Ratio Anomaly...          | 1                | 1         |
+| Unknown Sample Type...              | 1                | 1         |
+| ThresholdPrerequisite Concentration | 10               | 0         |
+||||
+
+
+<br>
 <hr><h2 style="text-align: center">Done !!!</h2><hr>
+

@@ -365,13 +365,12 @@ code {
 <h1 id="rna-extraction---1-μg-"><b>RNA extraction ( ≤ 1 <i>μ</i>g )</b></h1>
 <h3 id="rneasy-micro-kit--manual-"><a href='https://www.qiagen.com/tw/products/discovery-and-translational-research/dna-rna-purification/rna-purification/total-rna/rneasy-kits'>RNeasy® Micro Kit</a> ( <a href='https://www.qiagen.com/en-US/resources/download/KitHandbook/hb-1920-003-hb-rneasy-micro-0321-ww'>Manual</a> )</h3>
 <h1 id="preparation">Preparation</h1>
-<p>Usage amount per sample:</p>
 <table>
 <thead>
 <tr>
 <th style="text-align:left">Chemical</th>
 <th style="text-align:center">Concentration</th>
-<th style="text-align:right">Amount</th>
+<th style="text-align:right">Amount per sample</th>
 <th style="text-align:center">Location</th>
 </tr>
 </thead>
@@ -431,12 +430,6 @@ code {
 <td style="text-align:center">fresh-prepared</td>
 </tr>
 <tr>
-<td style="text-align:left">RNase-free water</td>
-<td style="text-align:center">−</td>
-<td style="text-align:right">14 μL</td>
-<td style="text-align:center">RNA bench</td>
-</tr>
-<tr>
 <td style="text-align:left"></td>
 <td style="text-align:center"></td>
 <td style="text-align:right"></td>
@@ -456,10 +449,9 @@ code {
 <blockquote>
 <ul>
 <li><b>DNase Ⅰ stock solution</b>: Located at 4°C (b). Dissolve the lyophilized DNase Ⅰ in 550 μL RNase-free water. To avoid loss of DNase Ⅰ, do not open the vial. Inject RNase-free water into the vial using an RNase-free needle and syringe. Mix gently by inverting the vial. Do not vortex. Store the stock solution as single use aliquots at −20°C (9 months) or 4°C (1 month). Do not refreeze after thawing.</li>
-<li><b>Buffer RDD</b>: Located at 4°C (b). It provides efficient on-column digestion of DNA and also ensures that the RNA remains bound to the column.</li>
+<li><b>Buffer RDD</b>: Located at 4°C (b), in the same box with the DNase Ⅰ stock solution. It provides efficient on-column digestion of DNA and also ensures that the RNA remains bound to the column.</li>
 </ul>
 </blockquote>
-<br>
 <h1 id="procedure">Procedure</h1>
 <div style='border-left: 5px solid #cc3300; text-align: justify'>
   <ul>
@@ -469,34 +461,42 @@ code {
 </div>
 <h2 id="step-1-cell-lysis"><strong>Step 1: Cell lysis</strong></h2>
 <ol>
-<li>Dissect ≤ 5 mg tissue ( around 30 root tips ) and dab the surface dry gently (better to use KimWipes paper).</li>
+<li>
+<p>Put in 3 beads in each 1.5 mL microcentrifuge tube. Prepare <b style='color: darkorange'>350 μL Buffer RLT mixture</b> ( contains 1% <i>β</i>-ME ) into the eppendorf and put in ice to pre-cold the buffer.</p>
+</li>
+<li>
+<p>Flash freeze samples with liquid nitrogen, dissect ≤ 5 mg samples and immediately submerge them into the pre-colded Buffer RLT mixture.</p>
+</li>
 </ol>
 <blockquote>
 <ul>
-<li>Put the tissue into an eppendorf, slightly centrifuge to spin down the tissue to the bottom of the eppendorf. If the tissue is not used immediately, store the sample at -80°C.</li>
+<li>The rice root tip weight is approximately: [ 17.7, 20.6, 19.7, 21.2, 22.3 ] mg cm<sup>-1</sup>/ 10 root-tips ≈ <b style='color: darkorange'>0.2 mg / mm</b>. So the maximum is 10 root tips ( cut 2.5 mm ).</li>
+<li>Put the tissue into an eppendorf, slightly centrifuge to spin down the tissue to the bottom of the eppendorf. If the tissue is not used immediately, store the sample at −80°C.</li>
 </ul>
 </blockquote>
 <ol start="3">
-<li>
-<p>Close the eppendorf lid tightly, and then immediately put the eppendorf into liquid nitrogen ( it will float up by itself, no worry ).</p>
-</li>
-<li>
-<p>The drill of the TissueLyser instrument should be pre-cold, by inserting it into the liquid nitrogen.</p>
-</li>
-<li>
-<p>Take out the eppendorf and powderize the tissue with the TissueLyser instrument ( this step is extremely important to yield high quantity and quality of RNA, and this step also should be finished as quick as possible ).</p>
-</li>
-<li>
-<p>Add <b style='color: darkorange'>350 μL Buffer RLT mixture</b> into the eppendorf and immediately vortex to homogenize the buffer and the powderized tissue ( 10-15 secs )</p>
-</li>
-<li>
-<p>Now we get the <b style='color: darkorange'>raw lysate</b>. Place the eppendorf on ice to inhibit enzymatic activity of the lysate.</p>
-</li>
+<li>Disrupt the tissue using Tissue Grinder ( <b style='color:darkorange'>30 hits / sec</b>, <b style='color:darkorange'>10 mins</b> ).</li>
+</ol>
+<blockquote>
+<ul>
+<li>Place a thick layer of tissue paper between the tissue grinder adapter cover and the eppendorf tube caps to boost grinding efficiency and prevent the tube caps from popping open during high-speed reciprocal shaking.</li>
+</ul>
+</blockquote>
+<ol start="4">
+<li>(optional) Water bath ( <b style='color: red'>56°C</b>, <b style='color: red'>1 min</b> ). Help to disrupt the tissue and release RNA.</li>
+</ol>
+<blockquote>
+<ul>
+<li>This step will increase the RNA concentration by approximately 2–3 fold; however, it will also noticeably compromise RNA integrity. Therefore, this step is not recommended for RNA-seq applications.</li>
+</ul>
+</blockquote>
+<ol start="5">
+<li>Now we get the <b style='color: darkorange'>raw lysate</b>.</li>
 </ol>
 <h2 id="step-2-collect-the-lysate-supernatant"><strong>Step 2: Collect the lysate supernatant</strong></h2>
 <ol>
 <li>
-<p>Centrifuge the raw lysate ( 3 mins, 15000 rpm ).</p>
+<p>Centrifuge the raw lysate ( <b style='color: darkorange'>3 mins, 15000 rpm</b> ).</p>
 </li>
 <li>
 <p>Carefully take the supernatant to a new eppendorf, and then place on ice.</p>
@@ -508,13 +508,18 @@ code {
 <h2 id="step-3-wash-1"><strong>Step 3: Wash (1)</strong></h2>
 <ol>
 <li>
-<p>Transfer the sample ( including any precipitate that may have formed ) to an <b style='color: darkorange'>RNeasy MinElute® spin column</b> in a <b style='color: orange'>2 mL collection tube</b>. Close the lid and centrifuge ( <b style='color: darkorange'>4°C, 1 min, ≥ 15000 rpm</b> ). <b style='color: purple'>Discard the flow-through and reuse the collection tube</b> for the next step.</p>
+<p>Transfer the sample ( including any precipitate that may have formed ) to an <b style='color: darkorange'>RNeasy MinElute® spin column</b> in a <b style='color: darkorange'>2 mL collection tube</b>.</p>
 </li>
 <li>
-<p>Add <b style='color: darkorange'>350 μL Buffer RW1</b> to the RNeasy MinElute® spin column. Close the lid and centrifuge ( <b style='color: darkorange'>4°C, 1 min, ≥ 15000 rpm</b> ). <b style='color: purple'>Discard the flow-through and reuse the collection tube</b> for the next step.</p>
+<p>Close the lid and centrifuge ( <b style='color: darkorange'>4°C, 1 min, ≥ 15000 rpm</b> ). <b>Discard the flow-through and reuse the collection tube</b> for the next step.</p>
+</li>
+<li>
+<p>Add <b style='color: darkorange'>350 μL Buffer RW1</b> to the RNeasy MinElute® spin column.</p>
+</li>
+<li>
+<p>Close the lid and centrifuge ( <b style='color: darkorange'>4°C, 1 min, ≥ 15000 rpm</b> ). <b>Discard the flow-through and reuse the collection tube</b> for the next step.</p>
 </li>
 </ol>
-<div style='page-break-after: always;'></div>
 <h2 id="step-4-digest-dna"><strong>Step 4: Digest DNA</strong></h2>
 <ol>
 <li>Add the <b style='color: darkorange'>DNase I incubation mix (80 μL)</b> to the RNeasy MinElute® spin column membrane. Place on benchtop at room temperature for <b style='color: darkorange'>15 mins ~ 1 hour</b>.</li>
@@ -522,23 +527,22 @@ code {
 <blockquote>
 <ul>
 <li>Be sure to add the DNase I incubation mix directly to the RNeasy MinElute spin column membrane. DNase digestion will be incomplete if part of the mix sticks to the walls or the O-ring of the spin column</li>
-</ul>
-</blockquote>
-<blockquote>
-<ul>
 <li>The <b>DNase I incubation mix (80 μL)</b> should be fresh-prepared. Add 10 µL DNase I stock solution to 70 µL Buffer RDD, mix by inverting the tube, and put on ice. Please refer to the first page for details.</li>
 </ul>
 </blockquote>
 <h2 id="step-5-wash-2"><strong>Step 5: Wash (2)</strong></h2>
 <ol>
 <li>
-<p>Add <b style='color: darkorange'>350 μL Buffer RW1</b> to the RNeasy MinElute® spin column. Close the lid and centrifuge ( <b style='color: darkorange'>4°C, 1 min, ≥ 15000 rpm</b> ). <b style='color: purple'>Discard the flow-through and collection tube</b>.</p>
+<p>Add <b style='color: darkorange'>350 μL Buffer RW1</b> to the RNeasy MinElute® spin column. Close the lid and centrifuge ( <b style='color: darkorange'>4°C, 1 min, ≥ 15000 rpm</b> ). <b>Discard the flow-through and collection tube</b>.</p>
 </li>
 <li>
-<p>Place the RNeasy MinElute® spin column in a <b style='color: darkorange'>new 2 mL collection tube</b> (supplied). Add <b style='color: darkorange'>500 μL Buffer RPE</b> to the spin column. Close the lid and centrifuge ( <b style='color: darkorange'>4°C, 1 min, ≥ 15000 rpm</b> ). <b style='color: purple'>Discard the flow-through and reuse the collection tube</b>.</p>
+<p>Place the RNeasy MinElute® spin column in a <b style='color: darkorange'>new 2 mL collection tube</b> (supplied).</p>
 </li>
 <li>
-<p>Add <b style='color: darkorange'>500 μL 80% EtOH</b> to the spin column. Close the lid and centrifuge 2 times ( <b style='color: darkorange'>2 × 2 mins, ≥ 15000 rpm</b> ). <b style='color: purple'>Discard the flow-through and collection tube</b>.</p>
+<p>Add <b style='color: darkorange'>500 μL Buffer RPE</b> to the spin column. Close the lid and centrifuge ( <b style='color: darkorange'>4°C, 1 min, ≥ 15000 rpm</b> ). <b>Discard the flow-through and reuse the collection tube</b>.</p>
+</li>
+<li>
+<p>Add <b style='color: darkorange'>500 μL 80% EtOH</b> to the spin column. Close the lid and centrifuge 2 times ( <b style='color: darkorange'>2 × 2 mins, ≥ 15000 rpm</b> ). <b>Discard the flow-through and collection tube</b>.</p>
 </li>
 </ol>
 <blockquote>
@@ -546,12 +550,12 @@ code {
 <li>After centrifugation, carefully remove the RNeasy MinElute spin column from the collection tube so that the column does not contact the flow-through. Otherwise, carryover of ethanol will occur.</li>
 </ul>
 </blockquote>
-<ol start="4">
-<li>Place the RNeasy MinElute® spin column in a <b style='color: darkorange'>new 2 mL collection tube</b> (supplied). <b style='color: red'>Open the lid</b> and centrifuge at full speed ( <b style='color: darkorange'>4°C, 15 mins, ≥ 15000 rpm</b> ) to dry the membrane. <b style='color: purple'>Discard the flow-through and collection tube</b>.</li>
+<ol start="5">
+<li>Place the RNeasy MinElute® spin column in a <b style='color: darkorange'>new 2 mL collection tube</b> (supplied). Open the lid and centrifuge at full speed ( <b style='color: darkorange'>4°C, 15 mins, ≥ 15000 rpm</b> ) to dry the membrane. <b>Discard the flow-through and collection tube</b>.</li>
 </ol>
 <blockquote>
 <ul>
-<li>To avoid damage to their lids, place the spin columns into the centrifuge with at least one empty position between columns. Orient the lids so that they point in a direction opposite to the rotation of the rotor (e.g., if the rotor rotates clockwise, orient the lids counterclockwise)</li>
+<li>To avoid damage to their lids, place the spin columns into the centrifuge with at least one empty position between columns. Orient the lids so that they point in a direction opposite to the rotation of the rotor (e.g., if the rotor rotates counterclockwise, orient the lids pointing to clockwise)</li>
 </ul>
 </blockquote>
 <h2 id="step-6-elute-rna"><strong>Step 6: Elute RNA</strong></h2>
@@ -565,12 +569,19 @@ code {
 <li>
 <p>Centrifuge at full speed ( <b style='color: darkorange'>4°C, 1 ~ <u>15 mins</u>, ≥ 15000 rpm</b> ) to elute the RNA.</p>
 </li>
-<li>
-<p>Store the RNA eluate at <b>−20°C</b> ( few weeks ) or <b>−80°C</b> ( &gt; 1 year ).</p>
-</li>
 </ol>
-<div style='page-break-after: always;'></div>
-<h2 id="step-7-rna-quality--quantity-measurement"><strong>Step 7: RNA quality &amp; quantity measurement</strong></h2>
+<blockquote>
+<ul>
+<li>If high RNA concentration is required, repeat the elution step using the eluate. The RNA yield will be 15–30% less than that obtained using a second volume of RNase-free water, but the final RNA concentration will be higher.</li>
+</ul>
+</blockquote>
+<ol start="4">
+<li>Store the RNA eluate at <b>−20°C</b> ( few weeks ) or <b>−80°C</b> ( &gt; 1 year ).</li>
+</ol>
+<br>
+<hr><h2 style="text-align: center">Done !!!</h2><hr>
+<br>
+<h1 id="rna-quality--quantity-measurement">RNA quality &amp; quantity measurement</h1>
 <table>
 <thead>
 <tr>
@@ -602,6 +613,7 @@ code {
 </tr>
 </tbody>
 </table>
+<br>
 <h1 id="materials-provided-by-the-kit">Materials Provided by the kit</h1>
 <blockquote>
 <p>Buffer RLT (store at 15 - 25°C)<br>
@@ -620,168 +632,6 @@ RNeasy MinElute® spin columns (store at 2 - 8°C)<br>
 <li>Buffer RW1 is for washing membrane-bound RNA</li>
 <li><b style='color: violet'>RNeasy MinElute® spin columns</b> ( pink color lid ) stored at 4°C, b cabinet</li>
 </ul>
-<br>
-<div style='page-break-after: always;'></div>
-<!-- ================================================================================================================= -->
-<!-- RNA quantification with Qubit -->
-<!-- ================================================================================================================= -->
-<h1 id="rna-quantification-with-qubit"><strong>RNA quantification with Qubit™</strong></h1>
-<h3 id="qubit-rna-hs-assay-kit"><a href='https://www.thermofisher.com/order/catalog/product/Q32852'>Qubit™ RNA HS Assay Kit</a></h3>
-<h1 id="procedure-1">Procedure</h1>
-<h2 id="materials">Materials</h2>
-<blockquote>
-<p>For best results, ensure that all materials and reagents are at room temperature.</p>
-</blockquote>
-<ol>
-<li>Set up the required number of Qubit™ Assay Tubes for standards and samples. This assay requires 2 standards ( Component C and D ).</li>
-</ol>
-<ul>
-<li><i><strong>Note</strong>: Use only thin-wall, clear, 0.5 mL PCR tubes ( Cat. No. <a href='https://www.thermofisher.com/search/results?query=Q32856'>Q32856</a> ) for the Qubit™ 4 Fluorometer.</i></li>
-</ul>
-<ol start="2">
-<li>Label the tube lids.</li>
-</ol>
-<ul>
-<li><i><strong>Note</strong>: Do not label the side of the tubes, that will affect light penetration. Label the lid of each standard tube correctly, as the calibration of the Qubit™ Fluorometer requires the standards to be inserted into the instrument in the right order.</i></li>
-</ul>
-<h2 id="step-1-make-working-solution">Step 1: Make working solution</h2>
-<p>The working solution is a mixture of Component A (dye) and Component B (HS buffer), with a ratio of 1 : 199. For example, to make 10 tubes (8 samples + 2 standards), add 10 μL dye into 1990 μL HS buffer.</p>
-<ol>
-<li>Prepare the <b style='color: orange'>working solution</b> by diluting Component A 1:200 in Component B for each tube ( sample + standard solutions ). For example, 10 μL Component A + 1990 μL Component B for 10 tubes ( 8 samples + 2 standards ).</li>
-</ol>
-<ul>
-<li><i><strong>Note</strong>: <b style='color: red'>DO NOT</b> mix the working solution in a glass container. Use clean plastic tube</i></li>
-</ul>
-<h2 id="step-2-prepare-standard-solutions">Step 2: Prepare standard solutions</h2>
-<br>
-<div style='page-break-after: always;'></div>
-<h2 id="step-3-prepare-sample-solutions">Step 3: Prepare sample solutions</h2>
-<ol start="2">
-<li>Add the working solution to each tube such that the final volume is 200 μL.</li>
-</ol>
-<blockquote>
-<table>
-<thead>
-<tr>
-<th style="text-align:center"></th>
-<th style="text-align:center">Standard assay tubes</th>
-<th style="text-align:center">User sample assay tubes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:center">Volume of working solution</td>
-<td style="text-align:center">190 μL</td>
-<td style="text-align:center">180 – 199 μL</td>
-</tr>
-<tr>
-<td style="text-align:center">Volume of standard</td>
-<td style="text-align:center">10 μL</td>
-<td style="text-align:center">—</td>
-</tr>
-<tr>
-<td style="text-align:center">Volume of user sample</td>
-<td style="text-align:center">—</td>
-<td style="text-align:center">1 – 20 μL</td>
-</tr>
-<tr>
-<td style="text-align:center">Total volume in each assay tube</td>
-<td style="text-align:center">200 μL</td>
-<td style="text-align:center">200 μL</td>
-</tr>
-<tr>
-<td style="text-align:center"></td>
-<td style="text-align:center"></td>
-<td style="text-align:center"></td>
-</tr>
-</tbody>
-</table>
-</blockquote>
-<ol start="5">
-<li>Add <b style='color: orange'>10 μL</b> of Component C ( <b style='color: orange'>standard # 1</b> ) and D ( <b style='color: orange'>standard # 2</b> ) separately to the appropriate tubes.</li>
-<li>Add <b style='color: orange'>1 μL</b> of each user <b style='color: orange'>sample</b> to the appropriate tubes.</li>
-<li>Vigorously vortex for 3 ~ 5 seconds.</li>
-<li>Incubate at room temperature for 2 minutes. Then proceed to read standards and samples with the Qubit™ 4 Fluorometer.</li>
-</ol>
-<h2 id="reading-standards-and-samples">Reading standards and samples</h2>
-<ol>
-<li>On the <strong><code>Home</code></strong> screen, touch <strong><code>RNA</code></strong>, then select <strong><code>RNA High Sensitivity</code></strong> as the assay type. Touch <strong><code>Read standards</code></strong> to proceed.</li>
-<li>Insert the tube containing <strong>Standard # 1</strong> into the sample chamber, close the lid, then touch <strong><code>Read standard</code></strong>. When the reading is comnplete, remove Standard # 1.</li>
-<li>Insert the tube containing <strong>Standard # 2</strong> into the sample chamber, close the lid, then touch <strong><code>Read standard</code></strong>. When the reading is comnplete, remove Standard # 2.</li>
-<li>Touch <strong><code>Run samples</code></strong>.</li>
-<li>On the assay screen, select the <strong><code>Sample volume</code></strong> and <strong><code>Unit</code></strong>.</li>
-</ol>
-<ul>
-<li>Touch the + or - buttons on the wheel, or anywhere on the wheel itself, to select the sample volume added to the assay tube ( 1 μL in this protocol ).</li>
-<li>From the <strong><code>Unit</code></strong> dropdown menu, select the units for the output sample concentration.</li>
-</ul>
-<ol start="6">
-<li>Insert a sample tube into the sample chamber, close the lid, then touch <strong><code>Read tube</code></strong>. When the reading is complete ( ~ 3 seconds ), remove the sample tube.</li>
-</ol>
-<ul>
-<li>The top value ( in large font ) is the concentration of the original sample and the bottom value is the dilution concentration.</li>
-</ul>
-<ol start="7">
-<li>Repeat step 6 until all samples have been read.</li>
-</ol>
-<div style='page-break-after: always;'></div>
-<br>
-<!-- ================================================================================================================= -->
-<!-- Materials -->
-<!-- ================================================================================================================= -->
-<h1 id="materials-provided-by-the-kit-1">Materials Provided by the kit</h1>
-<table>
-<thead>
-<tr>
-<th style="text-align:center">Component</th>
-<th style="text-align:left">Material name</th>
-<th style="text-align:center">Q32852 <sup>*</sup></th>
-<th style="text-align:center">Concentration</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:center">A <sup>☨</sup></td>
-<td style="text-align:left">Qubit™ RNA HS Reagent</td>
-<td style="text-align:center">250 μL</td>
-<td style="text-align:center">200X in DMSO</td>
-</tr>
-<tr>
-<td style="text-align:center">B <sup>§</sup></td>
-<td style="text-align:left">Qubit™ RNA HS Buffer</td>
-<td style="text-align:center">50 mL</td>
-<td style="text-align:center">‐</td>
-</tr>
-<tr>
-<td style="text-align:center">C <sup>※</sup></td>
-<td style="text-align:left">Qubit™ RNA HS Standard # 1</td>
-<td style="text-align:center">1 mL</td>
-<td style="text-align:center">0 ng/μL in TE buffer</td>
-</tr>
-<tr>
-<td style="text-align:center">D <sup>※</sup></td>
-<td style="text-align:left">Qubit™ RNA HS Standard # 2</td>
-<td style="text-align:center">4 × 250 μL</td>
-<td style="text-align:center">10 ng/μL in TE buffer</td>
-</tr>
-<tr>
-<td style="text-align:center"></td>
-<td style="text-align:left"></td>
-<td style="text-align:center"></td>
-<td style="text-align:center"></td>
-</tr>
-</tbody>
-</table>
-<p><sup>*</sup> <strong>Q32852</strong>: Catalogue number. When stored as directed, kits are stable for 6 months.</p>
-<p><sup>☨</sup> <strong>Component A</strong>: Stored at 2 ~ 8°C ( short-term storage ) or ≤ -20°C ( long-term storage ), desiccated, protect from light. Located at -80°C, upper door, 2<sup>nd</sup> layer, 2<sup>nd</sup> column, 3<sup>rd</sup> drawer, 10 <i>µ</i>L <b style='color: darkorange'>pale blue</b> aliquots in PCR tubes.</p>
-<p><sup>§</sup> <strong>Component B</strong>: Stored at ≤ 30 °C. Located at VI.</p>
-<p><sup>※</sup> <strong>Component C &amp; D</strong>: Stored at 2 ~ 8°C ( short-term storage ) or ≤ -20°C ( long-term storage ). Located at -80°C, upper door, 2<sup>nd</sup> layer, 2<sup>nd</sup> column, 3<sup>rd</sup> drawer.</p>
-<br>
-<h1 id="materials-not-provided-by-the-kit">Materials NOT Provided by the kit</h1>
-<ol>
-<li>Plastic container ( RNase-free, disposable ) for mixing the Qubit™ working solution;</li>
-<li>Qubit™ Assay Tubes ( 500 tubes, Cat. No. <a href='https://www.thermofisher.com/search/results?query=Q32856'>Q32856</a> );</li>
-</ol>
 
 </body>
 </html>

@@ -453,7 +453,16 @@ code {
 <p><sup>ε</sup> <strong>Syringe Kit</strong>: <a href='https://www.agilent.com/store/productDetail.jsp?catalogId=G2938-68706'>Syringe Kit (G2938-68706)</a></p>
 <div style='page-break-after: always;'></div>
 <h1 id="procedure">Procedure</h1>
-<p>All instruments should be sterilized prior to the experiment</p>
+<div style='border-left: 5px solid #cc3300; padding: 0px 0px 0px 5px; font-size: 1.05em;'>
+  <ul>
+    <li>All instruments should be sterilized prior to the experiment.</li>
+    <li>All RNA samples should be should be placed on ice.</li>
+    <li>The ladder and marker reagent should be placed on ice.</li>
+    <li>Place the pipette tip to the bottom of the chip wells and gently dispense.</li>
+    <li>Pipette tip <b style='color:red'>DO NOT</b> touch the wall of the chip.</li>
+    <li><b style='color:red'>DO NOT</b> press the pipette until second stage to avoid bubbles.</li>
+  </ul>
+</div>
 <h2 id="step-1-gel-dye-mix"><strong>Step 1: Gel-Dye Mix</strong></h2>
 <p>One set of Gel-Dye Mix is for one chip ( 12 wells ).</p>
 <ol>
@@ -470,16 +479,18 @@ code {
 <h2 id="step-2-decontaminate-the-instrument-electrode"><strong>Step 2: Decontaminate the instrument electrode</strong></h2>
 <ol>
 <li>
-<p>Pipette <b style='color: darkorange'>350 μL RNaseZap™ solution</b> into an Electrode Cleaner ( we reuse this, marked as &quot;RNaseZap&quot; ). Close the machine lid to submerge the electrode probe into the solution for <b style='color: darkorange'>3 mins</b>.</p>
+<p>Switch on the PC and execute the <code style='color: purple'>2100 Expert</code> software.</p>
 </li>
 <li>
-<p>Pipette <b style='color: darkorange'>350 μL RNase-free water</b> into an Electrode Cleaner ( we reuse this, marked as &quot;RNase-free water&quot; ). Close the machine lid to submerge the electrode probe into the water for <b style='color: darkorange'>3 mins</b>.</p>
+<p>Pipette <b style='color: darkorange'>350 μL RNaseZap™ solution</b> into an Electrode Cleaner ( we reuse this, marked as &quot;RNaseZap&quot; ). Close the machine lid to submerge the electrode probe into the solution for <b style='color: darkorange'>30 secs</b>.</p>
+</li>
+<li>
+<p>Pipette <b style='color: darkorange'>350 μL RNase-free water</b> into an Electrode Cleaner ( we reuse this, marked as &quot;RNase-free water&quot; ). Close the machine lid to submerge the electrode probe into the water for <b style='color: darkorange'>30 secs</b>.</p>
 </li>
 <li>
 <p>Keep the lid opened for <b style='color: darkorange'>1 min</b> to <b style='color: darkorange'>air-dry</b> the electrode.</p>
 </li>
 </ol>
-<div style='border-left: 5px solid purple; padding: 10px 0 10px 20px; font-size: 1.1em;'>During this period, switch on the PC and execute the <code style='color: purple'>2100 Expert</code> software.</div>
 <h2 id="step-3-load-gel-dye-mix"><strong>Step 3: Load <b style='color: #40B5AD'>Gel-Dye Mix</b></strong></h2>
 <ol>
 <li>
@@ -533,12 +544,13 @@ code {
 </ul>
 </blockquote>
 <ol start="2">
-<li>
-<p>Put the chip <b style='color: darkorange'>horizontally</b> in the <b style='color: darkorange'>IKA vortexer</b> and vortex for <b style='color: darkorange'>1 min</b> at <b style='color: darkorange'>2400 rpm</b>. Hover your hand over the chip because it might fly out due to an overly strong vortex.</p>
-</li>
-<li>
-<p>Run the chip in the Agilent 2100 Bioanalyzer instrument within 5 mins.</p>
-</li>
+<li>Put the chip <b style='color: darkorange'>horizontally</b> in the <b style='color: darkorange'>IKA vortexer</b> and vortex for <b style='color: darkorange'>1 min</b> at <b style='color: darkorange'>2000 ~ 2400 rpm</b>. Hover your hand over the chip because it might fly out due to an overly strong vortex.</li>
+</ol>
+<div style='border-left: 5px solid #cc3300; padding: 0px 0px 0px 20px;'>
+  Please inspect the chip wells to confirm there are no air bubbles and that the solution meniscus is not too close to the top edge of the well. Both conditions can cause leakage currents between electrodes, resulting in a failed experiment. Simply exclude the problematic well by carefully aspirating the solution with a pipette.
+</div>
+<ol start="3">
+<li>Run the chip in the Agilent 2100 Bioanalyzer instrument within 5 mins.</li>
 </ol>
 <h2 id="step-7-on-machine"><strong>Step 7: On-machine</strong></h2>
 <ol>
@@ -576,6 +588,77 @@ code {
 <li>Quick look at RNA concentration, <code>Data</code> → <code>Electropherogram</code></li>
 </ul>
 </blockquote>
+<!-- <div style='page-break-after: always;'></div> -->
+<h2 id="step-8-adjust-parameters"><strong>Step 8: Adjust parameters</strong></h2>
+<p>If RIN value is not available, you can try to modify the parameters in <code>Electropherogram</code> →<br>
+Look at the right panel → <code>Global</code> → <code>Advanced</code> → Scroll down to the bottom and set:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Parameters</th>
+<th style="text-align:center">Default value</th>
+<th style="text-align:center">Adjust to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Pre Region Anomaly...</td>
+<td style="text-align:center">0.6</td>
+<td style="text-align:center">1</td>
+</tr>
+<tr>
+<td style="text-align:left">5S Region Anomaly...</td>
+<td style="text-align:center">0.5</td>
+<td style="text-align:center">1</td>
+</tr>
+<tr>
+<td style="text-align:left">Fast Region Anomaly...</td>
+<td style="text-align:center">1</td>
+<td style="text-align:center">1</td>
+</tr>
+<tr>
+<td style="text-align:left">Inter Region Anomaly...</td>
+<td style="text-align:center">0.7</td>
+<td style="text-align:center">1</td>
+</tr>
+<tr>
+<td style="text-align:left">Precursor Region Anomaly...</td>
+<td style="text-align:center">0.46</td>
+<td style="text-align:center">1</td>
+</tr>
+<tr>
+<td style="text-align:left">Post Region Anomaly...</td>
+<td style="text-align:center">0.45</td>
+<td style="text-align:center">1</td>
+</tr>
+<tr>
+<td style="text-align:left">Baseline Anomaly...</td>
+<td style="text-align:center">0.51</td>
+<td style="text-align:center">1</td>
+</tr>
+<tr>
+<td style="text-align:left">Ribosomal Ratio Anomaly...</td>
+<td style="text-align:center">1</td>
+<td style="text-align:center">1</td>
+</tr>
+<tr>
+<td style="text-align:left">Unknown Sample Type...</td>
+<td style="text-align:center">1</td>
+<td style="text-align:center">1</td>
+</tr>
+<tr>
+<td style="text-align:left">ThresholdPrerequisite Concentration</td>
+<td style="text-align:center">10</td>
+<td style="text-align:center">0</td>
+</tr>
+<tr>
+<td style="text-align:left"></td>
+<td style="text-align:center"></td>
+<td style="text-align:center"></td>
+</tr>
+</tbody>
+</table>
+<br>
 <hr><h2 style="text-align: center">Done !!!</h2><hr>
 
 </body>
